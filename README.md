@@ -26,7 +26,7 @@ Agent 365: Copilot Studio
 
 - [Pattens](https://pattens.tech)
   
-Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
+  Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
 
 - [Agentic Form](https://github.com/mylokaye/forms-v2)
   
