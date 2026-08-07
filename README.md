@@ -6,7 +6,15 @@ Live site: [mylokaye.info](https://mylokaye.info)
 
 ## About
 
-Mylo Kaye is based in Manchester, U.K. and works on customer experience tooling for Dynamics 365 CRM across global markets.
+I live in Manchester, U.K. and work on customer experience in the Dynamics 365 Business Application ecosystem.
+
+Specialisms:
+Dynamics 365: Sales, Customer Insights (Marketing), Customer Service
+Power Platform: Dataverse, Power Apps, Power Automate, Power BU, Power Pages
+
+Experience:
+Agent 365: Copilot Studio
+
 
 ## Pattens
 
