@@ -8,6 +8,12 @@ Live site: [mylokaye.info](https://mylokaye.info)
 
 Mylo Kaye is based in Manchester, U.K. and works on customer experience tooling for Dynamics 365 CRM across global markets.
 
+## Pattens
+
+Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
+
+- [Pattens](https://pattens.tech)
+
 
 ## Browser Extension
 
