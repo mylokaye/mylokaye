@@ -10,7 +10,7 @@ I live in Manchester, U.K. and work on customer experience in the Dynamics 365 B
 
 Specialisms:
 Dynamics 365: Sales, Customer Insights (Marketing), Customer Service
-Power Platform: Dataverse, Power Apps, Power Automate, Power BU, Power Pages
+Power Platform: Dataverse, Power Apps, Power Automate, Power BI, Power Pages
 
 Experience:
 Agent 365: Copilot Studio
