@@ -16,16 +16,25 @@ Experience:
 Agent 365: Copilot Studio
 
 
-## Pattens
+## Featured Projects
 
-Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
+
+
+- [Form Documentation for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)  
+  Documentation for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
 
 - [Pattens](https://pattens.tech)
+Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
 
+- [Agentic Form](https://github.com/mylokaye/forms-v2)  
+  Agentic-first html form for complex B2B websites.
+  
 
-## Browser Extension
+## Form Debugger
 
-The Form Debugger project is available for:
+[Form Debugger for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Debugger)  
+  Temporarily disables Dynamics 365 Customer Insights Forms cache so form changes can be tested quickly in Microsoft Edge or Chrome.
+Form Debugger is available for:
 
 - [Chrome Web Store](https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf)
 - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec?hl=en-GB)
