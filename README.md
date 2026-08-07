@@ -20,13 +20,16 @@ Agent 365: Copilot Studio
 
 
 
-- [Form Documentation for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)  
+- [Form Documentation for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)
+  
   Documentation for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
 
 - [Pattens](https://pattens.tech)
+  
 Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
 
-- [Agentic Form](https://github.com/mylokaye/forms-v2)  
+- [Agentic Form](https://github.com/mylokaye/forms-v2)
+  
   Agentic-first html form for complex B2B websites.
   
 
