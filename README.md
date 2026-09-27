@@ -2,7 +2,7 @@
 
 A personal project showcase for practical Dynamics 365 Customer Insights tools, browser utilities, and documentation by Mylo Kaye.
 
-Live site: [mylokaye.info](https://mylokaye.me)
+Live site: [mylokaye.me](https://mylokaye.me)
 
 ## About
 
