@@ -2,7 +2,7 @@
 
 A personal project showcase for practical Dynamics 365 Customer Insights tools, browser utilities, and documentation by Mylo Kaye.
 
-Live site: [mylokaye.info](https://mylokaye.info)
+Live site: [mylokaye.info](https://mylokaye.me)
 
 ## About
 
@@ -24,7 +24,7 @@ Agent 365: Copilot Studio
   
   Documentation for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
 
-- [Pattens](https://pattens.tech)
+- [Pattens](https://pattens.mylokaye.me)
   
   Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
 
