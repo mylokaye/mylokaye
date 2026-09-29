@@ -19,7 +19,6 @@ Agent 365: Copilot Studio
 ## Featured Projects
 
 
-
 - [Form Documentation for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)
   
   Documentation for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
@@ -31,6 +30,10 @@ Agent 365: Copilot Studio
 - [Agentic Form](https://github.com/mylokaye/forms-v2)
   
   Agentic-first html form for complex B2B websites.
+
+- [VS HTML Preview](https://marketplace.visualstudio.com/items?itemName=MyloKaye.vs-html-preview) · [Source code](https://github.com/mylokaye/vs-html-preview)
+  
+  Preview HTML files in a browser-like VS Code panel, with live refresh, relative asset support, and GitHub remote workspace support.
   
 
 ## Form Debugger
