@@ -19,9 +19,9 @@ Agent 365: Copilot Studio
 ## Featured Projects
 
 
-- [Form Documentation for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)
+- [Form Studio for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Docs)
   
-  Documentation for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
+  Chat GPT Plugin for creating, customizing, and managing Dynamics 365 Customer Insights - Journeys forms.
 
 - [Pattens](https://pattens.mylokaye.me)
   
