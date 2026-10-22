@@ -25,11 +25,7 @@ Agent 365: Copilot Studio
 
 - [Pattens](https://pattens.mylokaye.me)
   
-  Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.
-
-- [Agentic Form](https://github.com/mylokaye/forms-v2)
-  
-  Agentic-first html form for complex B2B websites.
+  Automating repeatable tasks which were done daily in my role as Dynamics 365 CRM manager.  
 
 - [VS HTML Preview](https://marketplace.visualstudio.com/items?itemName=MyloKaye.vs-html-preview) · [Source code](https://github.com/mylokaye/vs-html-preview)
   
