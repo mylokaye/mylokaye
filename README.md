@@ -32,11 +32,10 @@ Agent 365: Copilot Studio
   Preview HTML files in a browser-like VS Code panel, with live refresh, relative asset support, and GitHub remote workspace support.
   
 
-## Form Debugger
+## Dynamic Debugger
 
-[Form Debugger for Dynamics 365](https://github.com/mylokaye/D365-CIJ-Forms-Debugger)  
-  Temporarily disables Dynamics 365 Customer Insights Forms cache so form changes can be tested quickly in Microsoft Edge or Chrome.
-Form Debugger is available for:
+[Form Debugger for Dynamics 365](https://github.com/mylokaye/Dynamic-Debugger)  
+A Chrome and Microsoft Edge extension for Dynamics 365. Open the side panel to Detect a Journeys form or Fill a lookup with a list of names.
 
 - [Chrome Web Store](https://chromewebstore.google.com/detail/dynamics-365-form-debugge/kdhnliicfgopcijgepghgohnhafphohf)
 - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dynamics-365-form-debugge/ceoaoafhphcpdokfdfkiilmndbepbbec?hl=en-GB)
